@@ -1,0 +1,15 @@
+Git is a distributed version control system used to track changes in source code during software development.
+
+GitHub is a cloud-based platform that stores Git repositories online. It allows developers to share code, collaborate on projects, and maintain software versions.
+
+Features of Git:
+- Tracks code changes
+- Supports multiple developers
+- Maintains project history
+- Allows rollback to previous versions
+
+Features of GitHub:
+- Online repository hosting
+- Team collaboration
+- Pull requests and code review
+- Project management tools
